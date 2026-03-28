@@ -1,5 +1,5 @@
 # Task Manager API
-
+![CI](https://github.com/jonasferreira-silva1/task-manager-api/actions/workflows/ci.yml/badge.svg)
 ## Por que este projeto existe
 
 Este repositório nasceu como um **laboratório pessoal**: um lugar para exercitar **C# e o ecossistema .NET** com calma — da sintaxe e convenções da linguagem até os **fundamentos de uma API REST** que você encontraria em um time de produto: camadas bem separadas, persistência relacional, segurança com JWT, testes automatizados e um pipeline de CI que roda a cada push.
