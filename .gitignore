@@ -1,0 +1,25 @@
+## Build
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+*.cache
+
+## Visual Studio / Rider
+.vs/
+.idea/
+*.DotSettings.user
+
+## NuGet
+*.nupkg
+**/packages/
+
+## Test results
+TestResults/
+*.trx
+
+## OS
+Thumbs.db
+Desktop.ini
